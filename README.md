@@ -39,3 +39,40 @@ Academia OS is a domain operating-system portfolio, not a single monolithic appl
 - Measure learning, research quality and real-world impact—not AI activity volume.
 
 This is a reference architecture and implementation blueprint. It is not an accreditation, ethics approval or research compliance determination.
+
+
+## Artifact index
+### Product and portfolio
+- [Vision and charter](docs/product/vision-and-charter.md)
+- [Implementation backlog](docs/product/implementation-backlog.md)
+- [Portfolio catalog](docs/portfolio/portfolio-catalog.md)
+- [Capability domain catalog](html/portfolio/domain-catalog.html)
+
+### Architecture and platform
+- [Reference architecture specification](docs/architecture/reference-architecture.md)
+- [Reference architecture HTML](html/architecture/reference-architecture.html)
+- [Reference architecture SVG](html/architecture/academia-os-reference-architecture.svg)
+- [Capability model](docs/architecture/capability-model.md)
+- [Domain model](docs/architecture/domain-model.md)
+- [Security and NFR](docs/architecture/security-nfr.md)
+- [Integration and data architecture](docs/architecture/integration-and-data-architecture.md)
+- [Agentic Academia patterns](docs/agentic/agentic-academia-patterns.md)
+
+### Research and learning
+- [Research lifecycle](docs/domain/research-lifecycle.md)
+- [Research operating model](docs/research/research-operating-model.md)
+- [Grants and portfolio intelligence](docs/research/grants-and-research-portfolio.md)
+- [Reproducibility framework](docs/research/reproducibility-framework.md)
+- [Learning and curriculum](docs/domain/learning-and-curriculum.md)
+- [Learning operating model](docs/learning/learning-operating-model.md)
+- [Knowledge and open science](docs/domain/knowledge-and-open-science.md)
+
+### Governance, innovation and delivery
+- [Research ethics and integrity](docs/governance/research-ethics-integrity.md)
+- [Data governance](docs/governance/data-governance.md)
+- [Platform operating model](docs/operations/operating-model.md)
+- [Knowledge transfer](docs/innovation/knowledge-transfer.md)
+- [Competency and assessment framework](docs/assessment/competency-and-assessment-framework.md)
+- [Implementation roadmap](docs/roadmap/implementation-roadmap.md)
+- [Engineering labs](labs/README.md)
+- [Templates](templates/README.md)
